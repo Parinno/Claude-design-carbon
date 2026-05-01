@@ -1,0 +1,222 @@
+{
+  "primitive": {
+    "color": {
+      "white": {
+        "value": "#ffffff",
+        "type": "color"
+      },
+      "whiteHover": {
+        "value": "#e8e8e8",
+        "type": "color"
+      },
+      "black": {
+        "value": "#000000",
+        "type": "color"
+      },
+      "blackHover": {
+        "value": "#212121",
+        "type": "color"
+      },
+      "gray": {
+        "10": {
+          "value": "#f4f4f4",
+          "type": "color"
+        },
+        "20": {
+          "value": "#e0e0e0",
+          "type": "color"
+        },
+        "30": {
+          "value": "#c6c6c6",
+          "type": "color"
+        },
+        "40": {
+          "value": "#a8a8a8",
+          "type": "color"
+        },
+        "50": {
+          "value": "#8d8d8d",
+          "type": "color"
+        },
+        "60": {
+          "value": "#6f6f6f",
+          "type": "color"
+        },
+        "70": {
+          "value": "#525252",
+          "type": "color"
+        },
+        "80": {
+          "value": "#393939",
+          "type": "color"
+        },
+        "90": {
+          "value": "#262626",
+          "type": "color"
+        },
+        "100": {
+          "value": "#161616",
+          "type": "color"
+        }
+      },
+      "blue": {
+        "10": {
+          "value": "#edf5ff",
+          "type": "color"
+        },
+        "20": {
+          "value": "#d0e2ff",
+          "type": "color"
+        },
+        "30": {
+          "value": "#a6c8ff",
+          "type": "color"
+        },
+        "40": {
+          "value": "#78a9ff",
+          "type": "color"
+        },
+        "50": {
+          "value": "#4589ff",
+          "type": "color"
+        },
+        "60": {
+          "value": "#0f62fe",
+          "type": "color"
+        },
+        "70": {
+          "value": "#0043ce",
+          "type": "color"
+        },
+        "80": {
+          "value": "#002d9c",
+          "type": "color"
+        },
+        "90": {
+          "value": "#001d6c",
+          "type": "color"
+        },
+        "100": {
+          "value": "#001141",
+          "type": "color"
+        }
+      },
+      "red": {
+        "10": {
+          "value": "#fff1f1",
+          "type": "color"
+        },
+        "30": {
+          "value": "#ffb3b8",
+          "type": "color"
+        },
+        "50": {
+          "value": "#fa4d56",
+          "type": "color"
+        },
+        "60": {
+          "value": "#da1e28",
+          "type": "color"
+        },
+        "70": {
+          "value": "#a2191f",
+          "type": "color"
+        }
+      },
+      "green": {
+        "20": {
+          "value": "#a7f0ba",
+          "type": "color"
+        },
+        "40": {
+          "value": "#42be65",
+          "type": "color"
+        },
+        "50": {
+          "value": "#24a148",
+          "type": "color"
+        },
+        "60": {
+          "value": "#198038",
+          "type": "color"
+        }
+      },
+      "yellow": {
+        "20": {
+          "value": "#fddc69",
+          "type": "color"
+        },
+        "30": {
+          "value": "#f1c21b",
+          "type": "color"
+        },
+        "60": {
+          "value": "#8e6a00",
+          "type": "color"
+        }
+      },
+      "orange": {
+        "40": {
+          "value": "#ff832b",
+          "type": "color"
+        },
+        "60": {
+          "value": "#ba4e00",
+          "type": "color"
+        }
+      },
+      "purple": {
+        "40": {
+          "value": "#be95ff",
+          "type": "color"
+        },
+        "60": {
+          "value": "#8a3ffc",
+          "type": "color"
+        },
+        "70": {
+          "value": "#6929c4",
+          "type": "color"
+        }
+      },
+      "teal": {
+        "60": {
+          "value": "#007d79",
+          "type": "color"
+        }
+      },
+      "cyan": {
+        "60": {
+          "value": "#0072c3",
+          "type": "color"
+        },
+        "70": {
+          "value": "#00539a",
+          "type": "color"
+        }
+      },
+      "magenta": {
+        "60": {
+          "value": "#d02670",
+          "type": "color"
+        }
+      },
+      "coolGray": {
+        "60": {
+          "value": "#697077",
+          "type": "color"
+        },
+        "80": {
+          "value": "#343a3f",
+          "type": "color"
+        }
+      },
+      "warmGray": {
+        "60": {
+          "value": "#726e6e",
+          "type": "color"
+        }
+      }
+    }
+  }
+}

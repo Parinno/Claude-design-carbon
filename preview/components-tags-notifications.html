@@ -1,0 +1,36 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>body{margin:0;padding:20px;background:#fff;font-family:var(--cds-font-sans);font-size:14px}.row{display:flex;gap:8px;flex-wrap:wrap;margin-bottom:12px}.tag{display:inline-flex;align-items:center;gap:6px;height:24px;padding:0 8px;border-radius:999px;font-size:12px}
+.t-gray{background:#e0e0e0;color:#393939}
+.t-blue{background:#d0e2ff;color:#0043ce}
+.t-red{background:#ffd7d9;color:#750e13}
+.t-green{background:#a7f0ba;color:#044317}
+.t-magenta{background:#ffd6e8;color:#740937}
+.t-purple{background:#e8daff;color:#491d8b}
+.t-teal{background:#9ef0f0;color:#004144}
+.t-cyan{background:#bae6ff;color:#003a6d}
+.t-warn{background:#fddc69;color:#684e00}
+.t-orange{background:#ffd9be;color:#5e2900}
+.notif{display:flex;gap:12px;padding:12px 16px;box-shadow:inset 4px 0 0 0 var(--c,#0f62fe);background:#edf5ff;align-items:flex-start;margin-bottom:8px}
+.notif.err{--c:#da1e28;background:#fff1f1}
+.notif.warn{--c:#f1c21b;background:#fcf4d6}
+.notif.ok{--c:#24a148;background:#defbe6}
+.ic{width:20px;height:20px;flex-shrink:0;background:var(--c);mask:radial-gradient(circle,#000 50%,transparent 50%);}
+.t{font-weight:600;font-size:14px;color:#161616}
+.msg{font-size:14px;color:#393939}
+</style></head><body>
+<div class="row">
+<span class="tag t-gray">gray · default</span>
+<span class="tag t-blue">blue · info</span>
+<span class="tag t-red">red · error</span>
+<span class="tag t-green">green · success</span>
+<span class="tag t-warn">yellow · warn</span>
+<span class="tag t-orange">orange</span>
+<span class="tag t-purple">purple</span>
+<span class="tag t-magenta">magenta</span>
+<span class="tag t-teal">teal</span>
+<span class="tag t-cyan">cyan</span>
+</div>
+<div class="notif"><div><span class="t">Information ·</span> <span class="msg">Deploy pipeline started.</span></div></div>
+<div class="notif ok"><div><span class="t">Success ·</span> <span class="msg">Your changes were saved.</span></div></div>
+<div class="notif warn"><div><span class="t">Warning ·</span> <span class="msg">Deprecated API in use.</span></div></div>
+<div class="notif err"><div><span class="t">Error ·</span> <span class="msg">Invalid credentials.</span></div></div>
+</body></html>

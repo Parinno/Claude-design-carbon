@@ -1,0 +1,11 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>body{margin:0;padding:20px;background:#fff;font-family:var(--cds-font-sans)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:16px}.tile{background:#fff;box-shadow:inset 0 0 0 1px #e0e0e0;padding:16px}.tile h3{margin:0 0 8px;font-size:16px;font-weight:600;color:#161616}.tile p{margin:0;font-size:14px;color:#525252;line-height:1.43}.tile.click{cursor:pointer}.tile.click:hover{background:#f4f4f4}.tile.sel{box-shadow:inset 0 0 0 2px #0f62fe}</style></head><body>
+<div class="grid">
+<div class="tile"><h3>Default tile</h3><p>Sharp corners, subtle 1px border, no shadow. Layer-01 on background.</p></div>
+<div class="tile click"><h3>Clickable tile</h3><p>Hovers to $layer-hover-01. No lift, no shadow.</p></div>
+<div class="tile sel"><h3>Selected tile</h3><p>Border becomes Blue 60 (interactive), 2px inset.</p></div>
+<div class="tile" style="background:#f4f4f4;box-shadow:inset 0 0 0 1px #c6c6c6;position:relative">
+  <div style="position:absolute;top:12px;right:12px;display:inline-flex;align-items:center;height:20px;padding:0 8px;font-size:11px;background:#161616;color:#fff;border-radius:999px">AI</div>
+  <h3>AI-enhanced tile</h3><p>Blue aura border and inner shadow signal AI-generated content.</p>
+</div>
+</div>
+</body></html>

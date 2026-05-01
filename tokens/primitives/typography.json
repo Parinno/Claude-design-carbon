@@ -1,0 +1,116 @@
+{
+  "primitive": {
+    "font": {
+      "family": {
+        "sans": {
+          "value": "'IBM Plex Sans', system-ui, -apple-system, BlinkMacSystemFont, sans-serif",
+          "type": "fontFamily"
+        },
+        "mono": {
+          "value": "'IBM Plex Mono', 'Menlo', 'DejaVu Sans Mono', Courier, monospace",
+          "type": "fontFamily"
+        },
+        "serif": {
+          "value": "'IBM Plex Serif', Georgia, Times, serif",
+          "type": "fontFamily"
+        }
+      },
+      "size": {
+        "12": {
+          "value": "0.75rem",
+          "type": "dimension"
+        },
+        "14": {
+          "value": "0.875rem",
+          "type": "dimension"
+        },
+        "16": {
+          "value": "1rem",
+          "type": "dimension"
+        },
+        "18": {
+          "value": "1.125rem",
+          "type": "dimension"
+        },
+        "20": {
+          "value": "1.25rem",
+          "type": "dimension"
+        },
+        "24": {
+          "value": "1.5rem",
+          "type": "dimension"
+        },
+        "28": {
+          "value": "1.75rem",
+          "type": "dimension"
+        },
+        "32": {
+          "value": "2rem",
+          "type": "dimension"
+        },
+        "36": {
+          "value": "2.25rem",
+          "type": "dimension"
+        },
+        "42": {
+          "value": "2.625rem",
+          "type": "dimension"
+        },
+        "48": {
+          "value": "3rem",
+          "type": "dimension"
+        },
+        "54": {
+          "value": "3.375rem",
+          "type": "dimension"
+        },
+        "60": {
+          "value": "3.75rem",
+          "type": "dimension"
+        },
+        "68": {
+          "value": "4.25rem",
+          "type": "dimension"
+        },
+        "76": {
+          "value": "4.75rem",
+          "type": "dimension"
+        },
+        "84": {
+          "value": "5.25rem",
+          "type": "dimension"
+        },
+        "92": {
+          "value": "5.75rem",
+          "type": "dimension"
+        },
+        "102": {
+          "value": "6.375rem",
+          "type": "dimension"
+        }
+      },
+      "weight": {
+        "light": {
+          "value": 300,
+          "type": "fontWeight"
+        },
+        "regular": {
+          "value": 400,
+          "type": "fontWeight"
+        },
+        "medium": {
+          "value": 500,
+          "type": "fontWeight"
+        },
+        "semibold": {
+          "value": 600,
+          "type": "fontWeight"
+        },
+        "bold": {
+          "value": 700,
+          "type": "fontWeight"
+        }
+      }
+    }
+  }
+}

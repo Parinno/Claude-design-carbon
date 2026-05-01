@@ -1,0 +1,50 @@
+{
+  "primitive": {
+    "motion": {
+      "duration": {
+        "fast01": {
+          "value": "70ms",
+          "type": "duration"
+        },
+        "fast02": {
+          "value": "110ms",
+          "type": "duration"
+        },
+        "moderate01": {
+          "value": "150ms",
+          "type": "duration"
+        },
+        "moderate02": {
+          "value": "240ms",
+          "type": "duration"
+        },
+        "slow01": {
+          "value": "400ms",
+          "type": "duration"
+        },
+        "slow02": {
+          "value": "700ms",
+          "type": "duration"
+        }
+      },
+      "easing": {
+        "productive": {
+          "value": "cubic-bezier(0.2, 0, 0.38, 0.9)",
+          "type": "cubicBezier"
+        },
+        "expressive": {
+          "value": "cubic-bezier(0.4, 0.14, 0.3, 1)",
+          "type": "cubicBezier"
+        },
+        "entrance": {
+          "value": "cubic-bezier(0, 0, 0.38, 0.9)",
+          "type": "cubicBezier"
+        },
+        "exit": {
+          "value": "cubic-bezier(0.2, 0, 1, 0.9)",
+          "type": "cubicBezier"
+        }
+      }
+    }
+  }
+}

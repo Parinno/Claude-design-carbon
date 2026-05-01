@@ -1,0 +1,18 @@
+{
+  "primitive": {
+    "radius": {
+      "0": {
+        "value": "0",
+        "type": "dimension"
+      },
+      "sm": {
+        "value": "2px",
+        "type": "dimension"
+      },
+      "pill": {
+        "value": "999px",
+        "type": "dimension"
+      }
+    }
+  }
+}

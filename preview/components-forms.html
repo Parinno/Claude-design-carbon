@@ -1,0 +1,19 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"><link rel="stylesheet" href="../colors_and_type.css"><style>body{margin:0;padding:20px;background:#fff;font-family:var(--cds-font-sans)}.grid{display:grid;grid-template-columns:1fr 1fr;gap:24px}.field label{display:block;font-size:12px;color:#525252;margin-bottom:6px;letter-spacing:.32px}.input{height:40px;width:100%;background:#f4f4f4;border:0;border-bottom:1px solid #8d8d8d;padding:0 16px;font-size:14px;font-family:inherit;color:#161616;box-sizing:border-box}.input:focus{outline:2px solid #0f62fe;outline-offset:-2px;border-bottom-color:transparent}.err .input{outline:2px solid #da1e28;outline-offset:-2px}.err .hint{color:#da1e28}.hint{font-size:12px;color:#6f6f6f;margin-top:4px}
+.ck{display:flex;align-items:center;gap:8px;font-size:14px;color:#161616;margin-top:8px}.box{width:16px;height:16px;box-shadow:inset 0 0 0 1px #161616;display:inline-block;background:#fff}.box.on{background:#161616;position:relative}.box.on::after{content:"";position:absolute;left:3px;top:1px;width:4px;height:8px;border:solid #fff;border-width:0 2px 2px 0;transform:rotate(45deg)}
+.radio{width:16px;height:16px;border-radius:999px;box-shadow:inset 0 0 0 1px #161616;display:inline-block;position:relative}.radio.on::after{content:"";position:absolute;left:4px;top:4px;width:8px;height:8px;border-radius:999px;background:#161616}
+</style></head><body>
+<div class="grid">
+<div class="field"><label>Email</label><input class="input" placeholder="name@example.com"><div class="hint">We'll never share your email.</div></div>
+<div class="field err"><label>Password</label><input class="input" type="password" value="••••"><div class="hint">Required field</div></div>
+<div><label style="font-size:12px;color:#525252">Options</label>
+<div class="ck"><span class="box on"></span>Enable two-factor authentication</div>
+<div class="ck"><span class="box"></span>Send me product updates</div>
+<div class="ck"><span class="radio on"></span>Standard plan</div>
+<div class="ck"><span class="radio"></span>Enterprise plan</div>
+</div>
+<div class="field"><label>Workspace</label>
+<div class="input" style="display:flex;align-items:center;justify-content:space-between">Production<span style="font-size:11px">▾</span></div>
+<div class="hint">Select the active workspace</div>
+</div>
+</div>
+</body></html>

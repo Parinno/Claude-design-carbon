@@ -1,0 +1,225 @@
+{
+  "semantic": {
+    "color": {
+      "background": {
+        "type": "color"
+      },
+      "backgroundHover": {
+        "type": "color"
+      },
+      "backgroundActive": {
+        "type": "color"
+      },
+      "backgroundSelected": {
+        "type": "color"
+      },
+      "backgroundSelectedHover": {
+        "type": "color"
+      },
+      "backgroundInverse": {
+        "type": "color"
+      },
+      "backgroundInverseHover": {
+        "type": "color"
+      },
+      "backgroundBrand": {
+        "type": "color"
+      },
+      "layer01": {
+        "type": "color"
+      },
+      "layer02": {
+        "type": "color"
+      },
+      "layer03": {
+        "type": "color"
+      },
+      "layerHover01": {
+        "type": "color"
+      },
+      "layerHover02": {
+        "type": "color"
+      },
+      "layerSelected01": {
+        "type": "color"
+      },
+      "layerSelected02": {
+        "type": "color"
+      },
+      "layerSelectedInverse": {
+        "type": "color"
+      },
+      "layerAccent01": {
+        "type": "color"
+      },
+      "layerAccent02": {
+        "type": "color"
+      },
+      "field01": {
+        "type": "color"
+      },
+      "field02": {
+        "type": "color"
+      },
+      "fieldHover01": {
+        "type": "color"
+      },
+      "fieldHover02": {
+        "type": "color"
+      },
+      "borderSubtle00": {
+        "type": "color"
+      },
+      "borderSubtle01": {
+        "type": "color"
+      },
+      "borderSubtle02": {
+        "type": "color"
+      },
+      "borderStrong01": {
+        "type": "color"
+      },
+      "borderStrong02": {
+        "type": "color"
+      },
+      "borderTile01": {
+        "type": "color"
+      },
+      "borderInteractive": {
+        "type": "color"
+      },
+      "borderInverse": {
+        "type": "color"
+      },
+      "borderDisabled": {
+        "type": "color"
+      },
+      "textPrimary": {
+        "type": "color"
+      },
+      "textSecondary": {
+        "type": "color"
+      },
+      "textPlaceholder": {
+        "type": "color"
+      },
+      "textHelper": {
+        "type": "color"
+      },
+      "textError": {
+        "type": "color"
+      },
+      "textInverse": {
+        "type": "color"
+      },
+      "textOnColor": {
+        "type": "color"
+      },
+      "textOnColorDisabled": {
+        "type": "color"
+      },
+      "textDisabled": {
+        "type": "color"
+      },
+      "linkPrimary": {
+        "type": "color"
+      },
+      "linkPrimaryHover": {
+        "type": "color"
+      },
+      "linkSecondary": {
+        "type": "color"
+      },
+      "linkInverse": {
+        "type": "color"
+      },
+      "linkVisited": {
+        "type": "color"
+      },
+      "iconPrimary": {
+        "type": "color"
+      },
+      "iconSecondary": {
+        "type": "color"
+      },
+      "iconInverse": {
+        "type": "color"
+      },
+      "iconOnColor": {
+        "type": "color"
+      },
+      "iconInteractive": {
+        "type": "color"
+      },
+      "iconDisabled": {
+        "type": "color"
+      },
+      "supportError": {
+        "type": "color"
+      },
+      "supportSuccess": {
+        "type": "color"
+      },
+      "supportWarning": {
+        "type": "color"
+      },
+      "supportInfo": {
+        "type": "color"
+      },
+      "supportCautionMinor": {
+        "type": "color"
+      },
+      "supportCautionMajor": {
+        "type": "color"
+      },
+      "focus": {
+        "type": "color"
+      },
+      "focusInset": {
+        "type": "color"
+      },
+      "focusInverse": {
+        "type": "color"
+      },
+      "interactive": {
+        "type": "color"
+      },
+      "highlight": {
+        "type": "color"
+      },
+      "overlay": {
+        "type": "color"
+      },
+      "toggleOff": {
+        "type": "color"
+      },
+      "shadow": {
+        "type": "color"
+      },
+      "aiInnerShadow": {
+        "type": "color"
+      },
+      "aiAuraStart": {
+        "type": "color"
+      },
+      "aiAuraStartSm": {
+        "type": "color"
+      },
+      "aiAuraEnd": {
+        "type": "color"
+      },
+      "aiBorderStrong": {
+        "type": "color"
+      },
+      "aiBorderStart": {
+        "type": "color"
+      },
+      "aiBorderEnd": {
+        "type": "color"
+      },
+      "aiDropShadow": {
+        "type": "color"
+      }
+    }
+  }
+}

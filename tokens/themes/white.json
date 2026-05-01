@@ -1,0 +1,298 @@
+{
+  "theme": {
+    "color": {
+      "background": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "backgroundHover": {
+        "value": "rgba(141, 141, 141, 0.12)",
+        "type": "color"
+      },
+      "backgroundActive": {
+        "value": "rgba(141, 141, 141, 0.50)",
+        "type": "color"
+      },
+      "backgroundSelected": {
+        "value": "rgba(141, 141, 141, 0.20)",
+        "type": "color"
+      },
+      "backgroundSelectedHover": {
+        "value": "rgba(141, 141, 141, 0.32)",
+        "type": "color"
+      },
+      "backgroundInverse": {
+        "value": "{primitive.color.gray.80}",
+        "type": "color"
+      },
+      "backgroundInverseHover": {
+        "value": "#474747",
+        "type": "color"
+      },
+      "backgroundBrand": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "layer01": {
+        "value": "{primitive.color.gray.10}",
+        "type": "color"
+      },
+      "layer02": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "layer03": {
+        "value": "{primitive.color.gray.10}",
+        "type": "color"
+      },
+      "layerHover01": {
+        "value": "#e8e8e8",
+        "type": "color"
+      },
+      "layerHover02": {
+        "value": "{primitive.color.whiteHover}",
+        "type": "color"
+      },
+      "layerSelected01": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "layerSelected02": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "layerSelectedInverse": {
+        "value": "{primitive.color.gray.100}",
+        "type": "color"
+      },
+      "layerAccent01": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "layerAccent02": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "field01": {
+        "value": "{primitive.color.gray.10}",
+        "type": "color"
+      },
+      "field02": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "fieldHover01": {
+        "value": "#e8e8e8",
+        "type": "color"
+      },
+      "fieldHover02": {
+        "value": "{primitive.color.whiteHover}",
+        "type": "color"
+      },
+      "borderSubtle00": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "borderSubtle01": {
+        "value": "{primitive.color.gray.30}",
+        "type": "color"
+      },
+      "borderSubtle02": {
+        "value": "{primitive.color.gray.20}",
+        "type": "color"
+      },
+      "borderStrong01": {
+        "value": "{primitive.color.gray.50}",
+        "type": "color"
+      },
+      "borderStrong02": {
+        "value": "{primitive.color.gray.50}",
+        "type": "color"
+      },
+      "borderTile01": {
+        "value": "{primitive.color.gray.30}",
+        "type": "color"
+      },
+      "borderInteractive": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "borderInverse": {
+        "value": "{primitive.color.gray.100}",
+        "type": "color"
+      },
+      "borderDisabled": {
+        "value": "{primitive.color.gray.30}",
+        "type": "color"
+      },
+      "textPrimary": {
+        "value": "{primitive.color.gray.100}",
+        "type": "color"
+      },
+      "textSecondary": {
+        "value": "{primitive.color.gray.70}",
+        "type": "color"
+      },
+      "textPlaceholder": {
+        "value": "rgba(22, 22, 22, 0.40)",
+        "type": "color"
+      },
+      "textHelper": {
+        "value": "{primitive.color.gray.60}",
+        "type": "color"
+      },
+      "textError": {
+        "value": "{primitive.color.red.60}",
+        "type": "color"
+      },
+      "textInverse": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "textOnColor": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "textOnColorDisabled": {
+        "value": "{primitive.color.gray.50}",
+        "type": "color"
+      },
+      "textDisabled": {
+        "value": "rgba(22, 22, 22, 0.25)",
+        "type": "color"
+      },
+      "linkPrimary": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "linkPrimaryHover": {
+        "value": "{primitive.color.blue.70}",
+        "type": "color"
+      },
+      "linkSecondary": {
+        "value": "{primitive.color.blue.70}",
+        "type": "color"
+      },
+      "linkInverse": {
+        "value": "{primitive.color.blue.40}",
+        "type": "color"
+      },
+      "linkVisited": {
+        "value": "{primitive.color.purple.60}",
+        "type": "color"
+      },
+      "iconPrimary": {
+        "value": "{primitive.color.gray.100}",
+        "type": "color"
+      },
+      "iconSecondary": {
+        "value": "{primitive.color.gray.70}",
+        "type": "color"
+      },
+      "iconInverse": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "iconOnColor": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "iconInteractive": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "iconDisabled": {
+        "value": "rgba(22,22,22,0.25)",
+        "type": "color"
+      },
+      "supportError": {
+        "value": "{primitive.color.red.60}",
+        "type": "color"
+      },
+      "supportSuccess": {
+        "value": "{primitive.color.green.50}",
+        "type": "color"
+      },
+      "supportWarning": {
+        "value": "{primitive.color.yellow.30}",
+        "type": "color"
+      },
+      "supportInfo": {
+        "value": "{primitive.color.blue.70}",
+        "type": "color"
+      },
+      "supportCautionMinor": {
+        "value": "{primitive.color.yellow.30}",
+        "type": "color"
+      },
+      "supportCautionMajor": {
+        "value": "{primitive.color.orange.40}",
+        "type": "color"
+      },
+      "focus": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "focusInset": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "focusInverse": {
+        "value": "{primitive.color.white}",
+        "type": "color"
+      },
+      "interactive": {
+        "value": "{primitive.color.blue.60}",
+        "type": "color"
+      },
+      "highlight": {
+        "value": "{primitive.color.blue.20}",
+        "type": "color"
+      },
+      "overlay": {
+        "value": "rgba(0, 0, 0, 0.50)",
+        "type": "color"
+      },
+      "toggleOff": {
+        "value": "{primitive.color.gray.50}",
+        "type": "color"
+      },
+      "shadow": {
+        "value": "rgba(0, 0, 0, 0.30)",
+        "type": "color"
+      },
+      "aiInnerShadow": {
+        "value": "rgba(69, 137, 255, 0.10)",
+        "type": "color"
+      },
+      "aiAuraStart": {
+        "value": "rgba(69, 137, 255, 0.10)",
+        "type": "color"
+      },
+      "aiAuraStartSm": {
+        "value": "rgba(69, 137, 255, 0.16)",
+        "type": "color"
+      },
+      "aiAuraEnd": {
+        "value": "rgba(255, 255, 255, 0)",
+        "type": "color"
+      },
+      "aiBorderStrong": {
+        "value": "{primitive.color.blue.50}",
+        "type": "color"
+      },
+      "aiBorderStart": {
+        "value": "rgba(166, 200, 255, 0.64)",
+        "type": "color"
+      },
+      "aiBorderEnd": {
+        "value": "{primitive.color.blue.40}",
+        "type": "color"
+      },
+      "aiDropShadow": {
+        "value": "rgba(15, 98, 254, 0.10)",
+        "type": "color"
+      }
+    }
+  }
+}
