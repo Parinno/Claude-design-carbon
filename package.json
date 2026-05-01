@@ -1,0 +1,55 @@
+{
+  "name": "claude-design-carbon",
+  "version": "0.1.0",
+  "description": "Carbon-derived design tokens, theme CSS, and Tailwind helpers for downstream apps.",
+  "license": "UNLICENSED",
+  "private": false,
+  "main": "./index.js",
+  "exports": {
+    ".": {
+      "require": "./index.js",
+      "import": "./index.mjs"
+    },
+    "./tokens": {
+      "require": "./tokens.js",
+      "import": "./tokens.mjs"
+    },
+    "./styles.css": "./colors_and_type.css",
+    "./tailwind-preset": {
+      "require": "./tailwind-preset.js",
+      "import": "./tailwind-preset.mjs"
+    },
+    "./tokens/*": "./tokens/*",
+    "./package.json": "./package.json"
+  },
+  "files": [
+    "README.md",
+    "docs/",
+    "colors_and_type.css",
+    "index.js",
+    "index.mjs",
+    "tokens.js",
+    "tokens.mjs",
+    "tailwind-preset.js",
+    "tailwind-preset.mjs",
+    "lib/",
+    "tokens/"
+  ],
+  "sideEffects": [
+    "./colors_and_type.css"
+  ],
+  "scripts": {
+    "build": "node build/scripts/generate-tokens.js",
+    "validate:tokens": "node build/scripts/validate-tokens.js",
+    "validate:api": "node build/scripts/validate-public-api.js",
+    "check": "npm run build && npm run validate:tokens && npm run validate:api",
+    "pack:check": "npm pack --dry-run --cache ./.npm-pack-cache"
+  },
+  "keywords": [
+    "carbon",
+    "design-system",
+    "design-tokens",
+    "tailwind",
+    "css-variables"
+  ]
+}

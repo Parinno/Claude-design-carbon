@@ -241,7 +241,85 @@
 
 }
 
-/* Gray 100 dark theme — apply on <body data-carbon-theme="g100"> or .cds-theme-g100 */
+/* White theme — default at :root and available for subtree scoping via [data-carbon-theme="white"] or .cds-theme-white */
+[data-carbon-theme="white"],
+.cds-theme-white {
+  --cds-background: var(--cds-white);
+  --cds-background-hover: rgba(141, 141, 141, 0.12);
+  --cds-background-active: rgba(141, 141, 141, 0.50);
+  --cds-background-selected: rgba(141, 141, 141, 0.20);
+  --cds-background-selected-hover: rgba(141, 141, 141, 0.32);
+  --cds-background-inverse: var(--cds-gray-80);
+  --cds-background-inverse-hover: #474747;
+  --cds-background-brand: var(--cds-blue-60);
+  --cds-layer01: var(--cds-gray-10);
+  --cds-layer02: var(--cds-white);
+  --cds-layer03: var(--cds-gray-10);
+  --cds-layer-hover01: #e8e8e8;
+  --cds-layer-hover02: var(--cds-white-hover);
+  --cds-layer-selected01: var(--cds-gray-20);
+  --cds-layer-selected02: var(--cds-gray-20);
+  --cds-layer-selected-inverse: var(--cds-gray-100);
+  --cds-layer-accent01: var(--cds-gray-20);
+  --cds-layer-accent02: var(--cds-gray-20);
+  --cds-field01: var(--cds-gray-10);
+  --cds-field02: var(--cds-white);
+  --cds-field-hover01: #e8e8e8;
+  --cds-field-hover02: var(--cds-white-hover);
+  --cds-border-subtle00: var(--cds-gray-20);
+  --cds-border-subtle01: var(--cds-gray-30);
+  --cds-border-subtle02: var(--cds-gray-20);
+  --cds-border-strong01: var(--cds-gray-50);
+  --cds-border-strong02: var(--cds-gray-50);
+  --cds-border-tile01: var(--cds-gray-30);
+  --cds-border-interactive: var(--cds-blue-60);
+  --cds-border-inverse: var(--cds-gray-100);
+  --cds-border-disabled: var(--cds-gray-30);
+  --cds-text-primary: var(--cds-gray-100);
+  --cds-text-secondary: var(--cds-gray-70);
+  --cds-text-placeholder: rgba(22, 22, 22, 0.40);
+  --cds-text-helper: var(--cds-gray-60);
+  --cds-text-error: var(--cds-red-60);
+  --cds-text-inverse: var(--cds-white);
+  --cds-text-on-color: var(--cds-white);
+  --cds-text-on-color-disabled: var(--cds-gray-50);
+  --cds-text-disabled: rgba(22, 22, 22, 0.25);
+  --cds-link-primary: var(--cds-blue-60);
+  --cds-link-primary-hover: var(--cds-blue-70);
+  --cds-link-secondary: var(--cds-blue-70);
+  --cds-link-inverse: var(--cds-blue-40);
+  --cds-link-visited: var(--cds-purple-60);
+  --cds-icon-primary: var(--cds-gray-100);
+  --cds-icon-secondary: var(--cds-gray-70);
+  --cds-icon-inverse: var(--cds-white);
+  --cds-icon-on-color: var(--cds-white);
+  --cds-icon-interactive: var(--cds-blue-60);
+  --cds-icon-disabled: rgba(22,22,22,0.25);
+  --cds-support-error: var(--cds-red-60);
+  --cds-support-success: var(--cds-green-50);
+  --cds-support-warning: var(--cds-yellow-30);
+  --cds-support-info: var(--cds-blue-70);
+  --cds-support-caution-minor: var(--cds-yellow-30);
+  --cds-support-caution-major: var(--cds-orange-40);
+  --cds-focus: var(--cds-blue-60);
+  --cds-focus-inset: var(--cds-white);
+  --cds-focus-inverse: var(--cds-white);
+  --cds-interactive: var(--cds-blue-60);
+  --cds-highlight: var(--cds-blue-20);
+  --cds-overlay: rgba(0, 0, 0, 0.50);
+  --cds-toggle-off: var(--cds-gray-50);
+  --cds-shadow: rgba(0, 0, 0, 0.30);
+  --cds-ai-inner-shadow: rgba(69, 137, 255, 0.10);
+  --cds-ai-aura-start: rgba(69, 137, 255, 0.10);
+  --cds-ai-aura-start-sm: rgba(69, 137, 255, 0.16);
+  --cds-ai-aura-end: rgba(255, 255, 255, 0);
+  --cds-ai-border-strong: var(--cds-blue-50);
+  --cds-ai-border-start: rgba(166, 200, 255, 0.64);
+  --cds-ai-border-end: var(--cds-blue-40);
+  --cds-ai-drop-shadow: rgba(15, 98, 254, 0.10);
+}
+
+/* Gray 100 dark theme — apply on [data-carbon-theme="g100"] or .cds-theme-g100 */
 [data-carbon-theme="g100"],
 .cds-theme-g100 {
   --cds-background: var(--cds-gray-100);
@@ -251,25 +329,30 @@
   --cds-background-selected-hover: rgba(141, 141, 141, 0.32);
   --cds-background-inverse: var(--cds-gray-10);
   --cds-background-inverse-hover: #d1d1d1;
-  --cds-layer-01: var(--cds-gray-90);
-  --cds-layer-02: var(--cds-gray-80);
-  --cds-layer-03: var(--cds-gray-70);
-  --cds-layer-hover-01: #333333;
-  --cds-layer-hover-02: #474747;
-  --cds-layer-selected-01: var(--cds-gray-80);
-  --cds-layer-selected-02: var(--cds-gray-70);
-  --cds-layer-accent-01: var(--cds-gray-80);
-  --cds-layer-accent-02: var(--cds-gray-70);
-  --cds-field-01: var(--cds-gray-90);
-  --cds-field-02: var(--cds-gray-80);
-  --cds-field-hover-01: #333333;
-  --cds-field-hover-02: #474747;
-  --cds-border-subtle-00: var(--cds-gray-80);
-  --cds-border-subtle-01: var(--cds-gray-70);
-  --cds-border-subtle-02: var(--cds-gray-70);
-  --cds-border-strong-01: var(--cds-gray-50);
-  --cds-border-tile-01: var(--cds-gray-70);
+  --cds-background-brand: var(--cds-blue-60);
+  --cds-layer01: var(--cds-gray-90);
+  --cds-layer02: var(--cds-gray-80);
+  --cds-layer03: var(--cds-gray-70);
+  --cds-layer-hover01: #333333;
+  --cds-layer-hover02: #474747;
+  --cds-layer-selected01: var(--cds-gray-80);
+  --cds-layer-selected02: var(--cds-gray-70);
+  --cds-layer-selected-inverse: var(--cds-gray-100);
+  --cds-layer-accent01: var(--cds-gray-80);
+  --cds-layer-accent02: var(--cds-gray-70);
+  --cds-field01: var(--cds-gray-90);
+  --cds-field02: var(--cds-gray-80);
+  --cds-field-hover01: #333333;
+  --cds-field-hover02: #474747;
+  --cds-border-subtle00: var(--cds-gray-80);
+  --cds-border-subtle01: var(--cds-gray-70);
+  --cds-border-subtle02: var(--cds-gray-70);
+  --cds-border-strong01: var(--cds-gray-50);
+  --cds-border-strong02: var(--cds-gray-50);
+  --cds-border-tile01: var(--cds-gray-70);
+  --cds-border-interactive: var(--cds-blue-60);
   --cds-border-inverse: var(--cds-white);
+  --cds-border-disabled: var(--cds-gray-30);
   --cds-text-primary: var(--cds-white);
   --cds-text-secondary: var(--cds-gray-30);
   --cds-text-placeholder: var(--cds-gray-60);
@@ -282,18 +365,36 @@
   --cds-link-primary: var(--cds-blue-40);
   --cds-link-primary-hover: var(--cds-blue-30);
   --cds-link-secondary: var(--cds-blue-30);
+  --cds-link-inverse: var(--cds-blue-40);
   --cds-link-visited: var(--cds-purple-40);
   --cds-icon-primary: var(--cds-white);
   --cds-icon-secondary: var(--cds-gray-30);
   --cds-icon-inverse: var(--cds-gray-100);
+  --cds-icon-on-color: var(--cds-white);
+  --cds-icon-interactive: var(--cds-blue-60);
   --cds-icon-disabled: rgba(244,244,244,0.25);
   --cds-support-error: #fa4d56;
   --cds-support-success: var(--cds-green-40);
   --cds-support-warning: var(--cds-yellow-30);
   --cds-support-info: var(--cds-blue-50);
+  --cds-support-caution-minor: var(--cds-yellow-30);
+  --cds-support-caution-major: var(--cds-orange-40);
   --cds-focus: var(--cds-white);
   --cds-focus-inset: var(--cds-gray-100);
+  --cds-focus-inverse: var(--cds-white);
+  --cds-interactive: var(--cds-blue-60);
+  --cds-highlight: var(--cds-blue-20);
   --cds-overlay: rgba(0,0,0,0.65);
+  --cds-toggle-off: var(--cds-gray-50);
+  --cds-shadow: rgba(0, 0, 0, 0.30);
+  --cds-ai-inner-shadow: rgba(69, 137, 255, 0.10);
+  --cds-ai-aura-start: rgba(69, 137, 255, 0.10);
+  --cds-ai-aura-start-sm: rgba(69, 137, 255, 0.16);
+  --cds-ai-aura-end: rgba(255, 255, 255, 0);
+  --cds-ai-border-strong: var(--cds-blue-50);
+  --cds-ai-border-start: rgba(166, 200, 255, 0.64);
+  --cds-ai-border-end: var(--cds-blue-40);
+  --cds-ai-drop-shadow: rgba(15, 98, 254, 0.10);
 }
 
 /* ───── Semantic type classes (Carbon type tokens, V11 names) ─────

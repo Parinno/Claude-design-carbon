@@ -25,6 +25,37 @@ IBM's open-source design system for digital products and experiences. This folde
 - Validate with `node build/scripts/validate-tokens.js`.
 - Treat `colors_and_type.css` as generated output, not a hand-edited source file.
 
+## Downstream consumption
+
+This repository is intended to be the canonical UI source of truth for downstream apps. Consumers should depend on this repo as a package and import its public entrypoints instead of copying token values or recreating Carbon styles locally.
+
+Recommended model:
+
+- Install this repo as a package dependency from a workspace, private registry, or Git reference.
+- Import runtime theme variables from `claude-design-carbon/styles.css`.
+- Import build-time tokens from `claude-design-carbon` or `claude-design-carbon/tokens`.
+- Import the optional Tailwind bridge from `claude-design-carbon/tailwind-preset`.
+
+Public API:
+
+- `claude-design-carbon` — aggregate JS API for `primitives`, `semantic`, `themes`, `themeNames`, and `tailwindPreset`.
+- `claude-design-carbon/tokens` — JS token API only.
+- `claude-design-carbon/tokens/*` — stable raw JSON token files for primitives, semantic tokens, and themes.
+- `claude-design-carbon/styles.css` — generated CSS variables, scoped theme selectors, and typography utility classes.
+- `claude-design-carbon/tailwind-preset` — optional Tailwind preset that maps utilities to this package's CSS variables.
+
+Internal-only:
+
+- `preview/` — preview pages.
+- `ui_kits/` — demo UI kit and example app shell.
+- `build/scripts/` — generation and validation internals.
+- `assets/` and `fonts/` — local repo assets, not part of the supported consumer API.
+- `colors_and_type.css` as a file path — public consumers should use the exported subpath `claude-design-carbon/styles.css` instead.
+
+Consumer documentation:
+
+- See [docs/consuming.md](docs/consuming.md) for install patterns, exact import examples, Tailwind integration, `ui-ford-reference` guidance, and the downstream update workflow.
+
 ## What Carbon is
 
 Carbon is a system for *software products*, not marketing. It's optimized for density, information hierarchy, and accessibility in enterprise contexts — data tables, dashboards, admin UIs, developer tools. The visual language is functional, sharp-cornered, and typographically disciplined. Think: **IBM Cloud, IBM watsonx, IBM Security** — not "playful SaaS marketing site."

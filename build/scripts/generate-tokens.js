@@ -253,66 +253,13 @@ function buildRootSection({ primitives, whiteTheme }) {
   return lines.join('\n');
 }
 
-function buildThemeSection(g100Theme) {
+function buildThemeSection(themeName, theme, comment) {
   const lines = [];
-  lines.push('/* Gray 100 dark theme — apply on <body data-carbon-theme="g100"> or .cds-theme-g100 */');
-  lines.push('[data-carbon-theme="g100"],');
-  lines.push('.cds-theme-g100 {');
+  lines.push(comment);
+  lines.push(`[data-carbon-theme="${themeName}"],`);
+  lines.push(`.cds-theme-${themeName} {`);
 
-  const order = [
-    'background',
-    'backgroundHover',
-    'backgroundActive',
-    'backgroundSelected',
-    'backgroundSelectedHover',
-    'backgroundInverse',
-    'backgroundInverseHover',
-    'layer01',
-    'layer02',
-    'layer03',
-    'layerHover01',
-    'layerHover02',
-    'layerSelected01',
-    'layerSelected02',
-    'layerAccent01',
-    'layerAccent02',
-    'field01',
-    'field02',
-    'fieldHover01',
-    'fieldHover02',
-    'borderSubtle00',
-    'borderSubtle01',
-    'borderSubtle02',
-    'borderStrong01',
-    'borderTile01',
-    'borderInverse',
-    'textPrimary',
-    'textSecondary',
-    'textPlaceholder',
-    'textHelper',
-    'textError',
-    'textInverse',
-    'textOnColor',
-    'textOnColorDisabled',
-    'textDisabled',
-    'linkPrimary',
-    'linkPrimaryHover',
-    'linkSecondary',
-    'linkVisited',
-    'iconPrimary',
-    'iconSecondary',
-    'iconInverse',
-    'supportError',
-    'supportSuccess',
-    'supportWarning',
-    'supportInfo',
-    'focus',
-    'focusInset',
-    'overlay',
-  ];
-
-  for (const key of order) {
-    const token = g100Theme[key];
+  for (const [key, token] of Object.entries(theme)) {
     lines.push(`  --cds-${toCssVarName(key)}: ${formatValue(token.value)};`);
   }
 
@@ -332,7 +279,9 @@ function buildCss(sources) {
     '',
     buildRootSection(sources),
     '',
-    buildThemeSection(sources.g100Theme),
+    buildThemeSection('white', sources.whiteTheme, '/* White theme — default at :root and available for subtree scoping via [data-carbon-theme="white"] or .cds-theme-white */'),
+    '',
+    buildThemeSection('g100', sources.g100Theme, '/* Gray 100 dark theme — apply on [data-carbon-theme="g100"] or .cds-theme-g100 */'),
     '',
     sources.utilityFragment,
     '',

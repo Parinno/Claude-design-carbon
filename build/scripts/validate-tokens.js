@@ -61,6 +61,7 @@ function main() {
   assert(css.includes('.cds-body-01'), 'Typography utility fragment was not appended to generated CSS.');
 
   const rootBlock = extractBlock(css, ':root');
+  const whiteBlock = extractBlock(css, '\\[data-carbon-theme="white"\\],\\s*\\.cds-theme-white');
   const g100Block = extractBlock(css, '\\[data-carbon-theme="g100"\\],\\s*\\.cds-theme-g100');
 
   assertDeclaration(rootBlock, '--cds-blue-60', primitives.colors.blue['60'].value);
@@ -68,6 +69,10 @@ function main() {
   assertDeclaration(rootBlock, '--cds-background', formatValue(whiteTheme.background.value));
   assertDeclaration(rootBlock, '--cds-border-interactive', formatValue(whiteTheme.borderInteractive.value));
   assertDeclaration(rootBlock, '--cds-ai-border-end', formatValue(whiteTheme.aiBorderEnd.value));
+
+  assertDeclaration(whiteBlock, '--cds-background', formatValue(whiteTheme.background.value));
+  assertDeclaration(whiteBlock, '--cds-text-primary', formatValue(whiteTheme.textPrimary.value));
+  assertDeclaration(whiteBlock, '--cds-ai-border-end', formatValue(whiteTheme.aiBorderEnd.value));
 
   assertDeclaration(g100Block, '--cds-background', formatValue(g100Theme.background.value));
   assertDeclaration(g100Block, '--cds-text-primary', formatValue(g100Theme.textPrimary.value));
